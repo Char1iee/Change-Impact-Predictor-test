@@ -2,44 +2,44 @@
 Mathematical utility functions
 """
 
-def foo(a: int, b: float) -> float:
+def foo(a: int, b: int) -> int:
     """
-    Add an integer and a float.
+    Add two integers.
     
     Args:
         a: An integer value
-        b: A float value
+        b: An integer value
     
     Returns:
-        The sum of a and b as a float
+        The sum of a and b as an integer
     """
-    return float(a) + b
+    return a + b
 
 
-def bar(x: str, y: int) -> str:
+def bar(x: str, y: str) -> str:
     """
-    Concatenate a string with an integer.
+    Concatenate two strings.
     
     Args:
         x: A string value
-        y: An integer value
+        y: A string value
     
     Returns:
         The concatenated string
     """
-    return x + str(y)
+    return x + y
 
 
-def baz(x: float, y: float) -> float:
+def baz(x: int, y: float) -> float:
     """
-    Multiply two float values.
+    Multiply an integer and a float.
     
     Args:
-        x: First float value
-        y: Second float value
+        x: An integer value
+        y: A float value
     
     Returns:
-        The product of x and y
+        The product of x and y as a float
     """
-    return x * y
+    return float(x) * y
 

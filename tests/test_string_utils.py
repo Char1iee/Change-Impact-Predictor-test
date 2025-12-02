@@ -8,20 +8,20 @@ from src.string_utils import process_text, combine_strings
 
 class TestStringUtils(unittest.TestCase):
     
-    def test_process_text_with_str_and_int(self):
-        """Test process_text function with string and int parameters"""
-        result = process_text("Hi", 3)
+    def test_process_text_with_str_and_float(self):
+        """Test process_text function with string and float parameters"""
+        result = process_text("Hi", 3.0)
         self.assertEqual(result, "HiHiHi")
         self.assertIsInstance(result, str)
     
     def test_process_text_with_zero_count(self):
         """Test process_text with zero count"""
-        result = process_text("Test", 0)
+        result = process_text("Test", 0.0)
         self.assertEqual(result, "")
     
     def test_process_text_with_empty_string(self):
         """Test process_text with empty string"""
-        result = process_text("", 5)
+        result = process_text("", 5.0)
         self.assertEqual(result, "")
     
     def test_combine_strings(self):

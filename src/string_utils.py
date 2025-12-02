@@ -2,18 +2,18 @@
 String utility functions
 """
 
-def process_text(text: str, count: int) -> str:
+def process_text(text: str, count: float) -> str:
     """
     Process text by repeating it a certain number of times.
     
     Args:
         text: The text to process
-        count: Number of times to repeat
+        count: Number of times to repeat (as float)
     
     Returns:
         The repeated text
     """
-    return text * count
+    return text * int(count)
 
 
 def combine_strings(s1: str, s2: str) -> str:
